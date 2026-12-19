@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -10 120 124" width="120" height="124">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#61744D"/><stop offset="1" stop-color="#3D5029"/></linearGradient>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="6" x2="0" y2="58"><stop offset="0" stop-color="#E4BA6A"/><stop offset="1" stop-color="#B4843A"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <!-- Reason: neumorphic pair, light from top-left and shade to bottom-right, lifts the clay off the page -->
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="-4" dy="-4" stdDeviation="4" flood-color="#fff" flood-opacity=".07"/>
+      <feDropShadow dx="5" dy="8" stdDeviation="6" flood-color="#000" flood-opacity=".7"/>
+    </filter>
+    <filter id="emboss" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="1.6" stdDeviation="1" flood-color="#000" flood-opacity=".6"/>
+    </filter>
+  </defs>
+  <g filter="url(#lift)"><rect x="8" y="6" width="80" height="80" rx="26" fill="url(#tile)"/></g>
+  <rect x="9" y="7" width="78" height="78" rx="25" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  <g filter="url(#emboss)" transform="translate(21 19) scale(.84)"><svg x="-4" y="-4" width="72" height="72" viewBox="8.06148 8.06085 47.8781 47.8781" xmlns:xlink="http://www.w3.org/1999/xlink"><defs></defs><path d="m43.279,20.906a0.803,0.803 0,0 1,1.236 -0.052,16.697 16.697,0 0,1 4.243,11.142 16.697,16.697 0,0 1,-3.745 10.556,0.803 0.803,0 0,1 -1.256,-0.024l-1.726,-2.272a0.803,0.803 0,0 1,-0.008 -0.963,12.322 12.322,0 0,0 2.38,-7.297c0,-2.978 -1.052,-5.712 -2.806,-7.851a0.803,0.803 0,0 1,-0.02 -0.995z" fill="#B9CD9A"/><path d="m25.706,33.561a0.803,0.803 0,0 1,-0.309 -1.473l11.319,-7.12a0.803,0.803 0,0 1,1.2 0.911l-3.893,12.8a0.803,0.803 0,0 1,-1.505 0.088l-1.975,-4.475z" fill="#B9CD9A"/><path d="m40.381,45.466a0.803,0.803 0,0 1,-0.249 1.188,16.697 16.697,0 0,1 -8.132,2.103 16.765,16.765 0,0 1,-16.757 -16.761,16.765 16.765,0 0,1 24.215,-15.007 0.803,0.803 0,0 1,0.281 1.204l-1.702,2.24a0.803,0.803 0,0 1,-0.971 0.245,12.322 12.322,0 0,0 -5.065,-1.084 12.402,12.402 0,0 0,-12.402 12.402c0,6.847 5.559,12.402 12.402,12.402a12.322,12.322 0,0 0,5.683 -1.377,0.803 0.803,0 0,1 1.007,0.225z" fill="#F3EEE4"/></svg></g>
+</svg>

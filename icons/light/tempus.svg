@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -10 120 124" width="120" height="124">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BE6C57"/><stop offset="1" stop-color="#9B4834"/></linearGradient>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="6" x2="0" y2="58"><stop offset="0" stop-color="#B8822F"/><stop offset="1" stop-color="#8A5A16"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <!-- Reason: neumorphic pair, light from top-left and shade to bottom-right, lifts the clay off the page -->
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="-4" dy="-4" stdDeviation="4" flood-color="#fff" flood-opacity=".95"/>
+      <feDropShadow dx="5" dy="8" stdDeviation="6" flood-color="#6B5A3A" flood-opacity=".28"/>
+    </filter>
+    <filter id="emboss" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="1.6" stdDeviation="1" flood-color="#000" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <g filter="url(#lift)"><rect x="8" y="6" width="80" height="80" rx="26" fill="url(#tile)"/></g>
+  <rect x="9" y="7" width="78" height="78" rx="25" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  <g filter="url(#emboss)" transform="translate(21 19) scale(.84)"><svg x="-4" y="-4" width="72" height="72" viewBox="11.3854 11.3646 85.3357 85.3357" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><linearGradient id="l-g0" gradientUnits="userSpaceOnUse" x1="122.34" y1="23.55" x2="377.69" y2="465.83"><stop offset="0.0" stop-color="#C4664F" stop-opacity="1.000"/><stop offset="1.0" stop-color="#C4664F" stop-opacity="1.000"/></linearGradient><linearGradient id="l-g1" gradientUnits="userSpaceOnUse" x1="116.21" y1="67.61" x2="403.29" y2="429.34"><stop offset="0.0" stop-color="#24211B" stop-opacity="0.400"/><stop offset="1.0" stop-color="#24211B" stop-opacity="0.800"/></linearGradient><linearGradient id="l-g2" gradientUnits="userSpaceOnUse" x1="420.63" y1="403.74" x2="78.4" y2="117.92"><stop offset="0.0" stop-color="#F7F2E8" stop-opacity="0.200"/><stop offset="1.0" stop-color="#F7F2E8" stop-opacity="0.302"/></linearGradient><linearGradient id="l-g3" gradientUnits="userSpaceOnUse" x1="420.63" y1="403.74" x2="78.4" y2="117.92"><stop offset="0.0" stop-color="#F7F2E8" stop-opacity="0.200"/><stop offset="1.0" stop-color="#F7F2E8" stop-opacity="0.302"/></linearGradient></defs><g transform="translate(21.5 21.5) rotate(0.0) scale(0.13 0.13) translate(-0.0 -0.0)"><path d="M250.41,20.5c126.89,0 229.75,102.86 229.75,229.75c0,126.89 -102.86,229.75 -229.75,229.75c-126.89,0 -229.75,-102.86 -229.75,-229.75C20.66,123.36 123.53,20.5 250.41,20.5ZM250.85,161.82c-49.09,0 -88.88,39.79 -88.88,88.88c0,49.09 39.79,88.88 88.88,88.88c49.09,0 88.88,-39.79 88.88,-88.88c0,-49.09 -39.79,-88.88 -88.88,-88.88Z" fill="url(#l-g1)"/><path d="M453.23,307.8c-18.5,72.24 -73.8,129.26 -144.2,148.92l-36.39,-138.74c21.97,-7.21 39.22,-24.84 45.88,-47.06l134.71,36.88Z" fill="url(#l-g2)"/><path d="M228.3,183.04c-21.73,7.15 -38.82,24.5 -45.62,46.39L47.5,192.42c18.5,-72.24 73.8,-129.26 144.2,-148.92l36.6,139.54Z" fill="url(#l-g3)"/><path d="M250.5,179.5c39.21,0 71,31.79 71,71s-31.79,71 -71,71s-71,-31.79 -71,-71s31.79,-71 71,-71ZM250,235c-8.28,0 -15,6.72 -15,15c0,8.28 6.72,15 15,15c8.28,0 15,-6.72 15,-15c0,-8.28 -6.72,-15 -15,-15Z" fill="#F7F2E8" fill-opacity="0.400"/></g></svg></g>
+</svg>

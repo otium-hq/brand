@@ -1,0 +1,71 @@
+# Fall — Kanagawa Wave (dark) / Kanagawa Lotus (light)
+# https://github.com/rebelot/kanagawa.nvim  (lua/kanagawa/colors.lua)
+
+[meta]
+name = "Kanagawa"
+wallpapers = ["minimalist-mountains", "anime", "dome"]  # one per day, see wallpapers.toml
+dark_name = "Kanagawa Wave"
+light_name = "Kanagawa Lotus"
+
+[dark]  # Wave
+bg      = "#1f1f28"  # sumiInk3
+bg_alt  = "#2a2a37"  # sumiInk4
+bg_hl   = "#363646"  # sumiInk5
+border  = "#54546d"  # sumiInk6
+fg      = "#dcd7ba"  # fujiWhite
+fg_dim  = "#727169"  # fujiGray
+sel_bg  = "#2d4f67"  # waveBlue2
+sel_fg  = "#c8c093"  # oldWhite
+accent  = "#ffa066"  # surimiOrange
+accent2 = "#dca561"  # autumnYellow
+urgent  = "#e82424"  # samuraiRed
+c0  = "#090618"
+c1  = "#c34043"
+c2  = "#76946a"
+c3  = "#c0a36e"
+c4  = "#7e9cd8"
+c5  = "#957fb8"
+c6  = "#6a9589"
+c7  = "#c8c093"
+c8  = "#727169"
+c9  = "#e82424"
+c10 = "#98bb6c"
+c11 = "#e6c384"
+c12 = "#7fb4ca"
+c13 = "#938aa9"
+c14 = "#7aa89f"
+c15 = "#dcd7ba"
+c16 = "#ffa066"
+c17 = "#ff5d62"
+
+[light]  # Lotus
+# Lotus's parchment (#f2ecbc and friends) pulled toward white; same hue, ~1/4 the saturation
+bg      = "#f7f5ee"
+bg_alt  = "#eeebe0"
+bg_hl   = "#e5e1d3"
+border  = "#d9d4c4"
+fg      = "#545464"  # lotusInk1
+fg_dim  = "#8a8980"  # lotusGray3
+sel_bg  = "#c9cbd1"  # lotusViolet3
+sel_fg  = "#43436c"  # lotusInk2 (upstream uses #dcd7ba here, which is unreadable)
+accent  = "#cc6d00"  # lotusOrange
+accent2 = "#c84053"  # lotusRed
+urgent  = "#e82424"  # lotusRed3
+c0  = "#1f1f28"
+c1  = "#c84053"
+c2  = "#6f894e"
+c3  = "#77713f"
+c4  = "#4d699b"
+c5  = "#b35b79"
+c6  = "#597b75"
+c7  = "#545464"
+c8  = "#8a8980"
+c9  = "#d7474b"
+c10 = "#6e915f"
+c11 = "#836f4a"
+c12 = "#6693bf"
+c13 = "#624c83"
+c14 = "#5e857a"
+c15 = "#43436c"
+c16 = "#e98a00"
+c17 = "#e82424"

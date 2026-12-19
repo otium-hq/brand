@@ -1,0 +1,1231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -10 120 124" width="120" height="124">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F3EA"/><stop offset="1" stop-color="#E6DECD"/></linearGradient>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="6" x2="0" y2="58"><stop offset="0" stop-color="#B8822F"/><stop offset="1" stop-color="#8A5A16"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <!-- Reason: neumorphic pair, light from top-left and shade to bottom-right, lifts the clay off the page -->
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="-4" dy="-4" stdDeviation="4" flood-color="#fff" flood-opacity=".95"/>
+      <feDropShadow dx="5" dy="8" stdDeviation="6" flood-color="#6B5A3A" flood-opacity=".28"/>
+    </filter>
+    <filter id="emboss" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="1.6" stdDeviation="1" flood-color="#000" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <g filter="url(#lift)"><rect x="8" y="6" width="80" height="80" rx="26" fill="url(#tile)"/></g>
+  <rect x="9" y="7" width="78" height="78" rx="25" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  <g filter="url(#emboss)" transform="translate(21 19) scale(.84)"><svg x="-4" y="-4" width="72" height="72" viewBox="4.42469 4.76236 19.6714 19.6714" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs
+     id="l-defs2">
+    <linearGradient
+      
+       id="l-linearGradient1811">
+      <stop
+         style="stop-color:#F7F2E8;stop-opacity:0.10196079"
+         offset="0"
+         id="l-stop1807" />
+      <stop
+         style="stop-color:#F7F2E8;stop-opacity:0"
+         offset="1"
+         id="l-stop1809" />
+    </linearGradient>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter3267">
+      <feFlood
+         flood-opacity="0.4"
+         flood-color="rgb(38,50,55)"
+         result="flood"
+         id="l-feFlood3257" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite3259" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.1"
+         result="blur"
+         id="l-feGaussianBlur3261" />
+      <feOffset
+         dx="0"
+         dy="0.2"
+         result="offset"
+         id="l-feOffset3263" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="fbSourceGraphic"
+         id="l-feComposite3265" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="l-feColorMatrix3269" />
+      <feFlood
+         id="l-feFlood3271"
+         flood-opacity="0.4"
+         flood-color="rgb(38,50,55)"
+         result="flood"
+         in="fbSourceGraphic" />
+      <feComposite
+         in2="fbSourceGraphic"
+         id="l-feComposite3273"
+         in="flood"
+         operator="in"
+         result="composite1" />
+      <feGaussianBlur
+         id="l-feGaussianBlur3275"
+         in="composite1"
+         stdDeviation="0.1"
+         result="blur" />
+      <feOffset
+         id="l-feOffset3277"
+         dx="0"
+         dy="0.3"
+         result="offset" />
+      <feComposite
+         in2="offset"
+         id="l-feComposite3279"
+         in="fbSourceGraphic"
+         operator="over"
+         result="fbSourceGraphic" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="l-feColorMatrix3281" />
+      <feFlood
+         id="l-feFlood3283"
+         flood-opacity="0.4"
+         flood-color="rgb(38,50,55)"
+         result="flood"
+         in="fbSourceGraphic" />
+      <feComposite
+         in2="fbSourceGraphic"
+         id="l-feComposite3285"
+         in="flood"
+         operator="in"
+         result="composite1" />
+      <feGaussianBlur
+         id="l-feGaussianBlur3287"
+         in="composite1"
+         stdDeviation="0.1"
+         result="blur" />
+      <feOffset
+         id="l-feOffset3289"
+         dx="0"
+         dy="1"
+         result="offset" />
+      <feComposite
+         in2="offset"
+         id="l-feComposite3291"
+         in="fbSourceGraphic"
+         operator="over"
+         result="composite2" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter3351">
+      <feFlood
+         flood-opacity="0.4"
+         flood-color="rgb(38,50,55)"
+         result="flood"
+         id="l-feFlood3341" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite3343" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur3345" />
+      <feOffset
+         dx="0"
+         dy="0.3"
+         result="offset"
+         id="l-feOffset3347" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite3349" />
+    </filter>
+    <filter
+       id="l-filter1096"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood1086"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.329412" />
+      <feComposite
+         id="l-feComposite1088"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur1090"
+         result="blur"
+         stdDeviation="0.2"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset1092"
+         result="offset"
+         dy="0.2"
+         dx="0" />
+      <feComposite
+         id="l-feComposite1094"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter886">
+      <feFlood
+         flood-opacity="0.329412"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood876" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite878" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.3"
+         result="blur"
+         id="l-feGaussianBlur880" />
+      <feOffset
+         dx="0"
+         dy="0.2"
+         result="offset"
+         id="l-feOffset882" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite884" />
+    </filter>
+    <filter
+       id="l-filter896"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood886"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.329412" />
+      <feComposite
+         id="l-feComposite888"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur890"
+         result="blur"
+         stdDeviation="0.3"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset892"
+         result="offset"
+         dy="0.2"
+         dx="0" />
+      <feComposite
+         id="l-feComposite894"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       id="l-filter908"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood898"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.329412" />
+      <feComposite
+         id="l-feComposite900"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur902"
+         result="blur"
+         stdDeviation="0.3"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset904"
+         result="offset"
+         dy="0.2"
+         dx="0" />
+      <feComposite
+         id="l-feComposite906"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       id="l-filter944"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood934"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.329412" />
+      <feComposite
+         id="l-feComposite936"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur938"
+         result="blur"
+         stdDeviation="0.3"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset940"
+         result="offset"
+         dy="0.2"
+         dx="0" />
+      <feComposite
+         id="l-feComposite942"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       id="l-filter956"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood946"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.329412" />
+      <feComposite
+         id="l-feComposite948"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur950"
+         result="blur"
+         stdDeviation="0.3"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset952"
+         result="offset"
+         dy="0.2"
+         dx="0" />
+      <feComposite
+         id="l-feComposite954"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       id="l-filter968"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood958"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.329412" />
+      <feComposite
+         id="l-feComposite960"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur962"
+         result="blur"
+         stdDeviation="0.3"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset964"
+         result="offset"
+         dy="0.2"
+         dx="0" />
+      <feComposite
+         id="l-feComposite966"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1179">
+      <feFlood
+         flood-opacity="0.329412"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1169" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1171" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.3"
+         result="blur"
+         id="l-feGaussianBlur1173" />
+      <feOffset
+         dx="0.2"
+         dy="0.2"
+         result="offset"
+         id="l-feOffset1175" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1177" />
+    </filter>
+    <filter
+       id="l-filter985"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood975"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.329412" />
+      <feComposite
+         id="l-feComposite977"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur979"
+         result="blur"
+         stdDeviation="0.3"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset981"
+         result="offset"
+         dy="0.3"
+         dx="0" />
+      <feComposite
+         id="l-feComposite983"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1238">
+      <feFlood
+         flood-opacity="0.101961"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1228" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1230" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.1"
+         result="blur"
+         id="l-feGaussianBlur1232" />
+      <feOffset
+         dx="-0.1"
+         dy="-0.1"
+         result="offset"
+         id="l-feOffset1234" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1236" />
+    </filter>
+    <filter
+       id="l-filter1004"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood994"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.101961" />
+      <feComposite
+         id="l-feComposite996"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur998"
+         result="blur"
+         stdDeviation="0.1"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset1000"
+         result="offset"
+         dy="-0.1"
+         dx="-0.1" />
+      <feComposite
+         id="l-feComposite1002"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       id="l-filter1402"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood1392"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.101961" />
+      <feComposite
+         id="l-feComposite1394"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur1396"
+         result="blur"
+         stdDeviation="0.1"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset1398"
+         result="offset"
+         dy="0"
+         dx="-0.1" />
+      <feComposite
+         id="l-feComposite1400"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       id="l-filter1414"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood1404"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.101961" />
+      <feComposite
+         id="l-feComposite1406"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur1408"
+         result="blur"
+         stdDeviation="0.1"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset1410"
+         result="offset"
+         dy="0"
+         dx="-0.1" />
+      <feComposite
+         id="l-feComposite1412"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter987">
+      <feFlood
+         flood-opacity="0.101961"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood977" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite979" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.1"
+         result="blur"
+         id="l-feGaussianBlur981" />
+      <feOffset
+         dx="-0.2"
+         dy="0"
+         result="offset"
+         id="l-feOffset983" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite985" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter999">
+      <feFlood
+         flood-opacity="0.101961"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood989" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite991" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.1"
+         result="blur"
+         id="l-feGaussianBlur993" />
+      <feOffset
+         dx="-0.2"
+         dy="0"
+         result="offset"
+         id="l-feOffset995" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite997" />
+    </filter>
+    <filter
+       id="l-filter1313"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood1303"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.160784" />
+      <feComposite
+         id="l-feComposite1305"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur1307"
+         result="blur"
+         stdDeviation="0.2"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset1309"
+         result="offset"
+         dy="0.1"
+         dx="-0.3" />
+      <feComposite
+         id="l-feComposite1311"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       id="l-filter1325"
+      
+       style="color-interpolation-filters:sRGB;">
+      <feFlood
+         id="l-feFlood1315"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.160784" />
+      <feComposite
+         id="l-feComposite1317"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="l-feGaussianBlur1319"
+         result="blur"
+         stdDeviation="0.2"
+         in="composite1" />
+      <feOffset
+         id="l-feOffset1321"
+         result="offset"
+         dy="0.1"
+         dx="-0.3" />
+      <feComposite
+         id="l-feComposite1323"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1223">
+      <feFlood
+         flood-opacity="0.121569"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1213" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1215" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1217" />
+      <feOffset
+         dx="-0.1"
+         dy="-0.1"
+         result="offset"
+         id="l-feOffset1219" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1221" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1572">
+      <feFlood
+         flood-opacity="0.121569"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1562" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1564" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1566" />
+      <feOffset
+         dx="-0.2"
+         dy="0.1"
+         result="offset"
+         id="l-feOffset1568" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1570" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1644">
+      <feFlood
+         flood-opacity="0.121569"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1634" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1636" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1638" />
+      <feOffset
+         dx="-0.1"
+         dy="0.1"
+         result="offset"
+         id="l-feOffset1640" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1642" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1656">
+      <feFlood
+         flood-opacity="0.121569"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1646" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1648" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1650" />
+      <feOffset
+         dx="-0.1"
+         dy="0.1"
+         result="offset"
+         id="l-feOffset1652" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1654" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1968">
+      <feFlood
+         flood-opacity="0.121569"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1958" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1960" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1962" />
+      <feOffset
+         dx="-0.4"
+         dy="0.1"
+         result="offset"
+         id="l-feOffset1964" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1966" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1980">
+      <feFlood
+         flood-opacity="0.121569"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1970" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1972" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1974" />
+      <feOffset
+         dx="-0.4"
+         dy="0.1"
+         result="offset"
+         id="l-feOffset1976" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1978" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1489">
+      <feFlood
+         flood-opacity="0.627451"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1479" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1481" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.3"
+         result="blur"
+         id="l-feGaussianBlur1483" />
+      <feOffset
+         dx="-2.77556e-17"
+         dy="0.2"
+         result="offset"
+         id="l-feOffset1485" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1487" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1645">
+      <feFlood
+         flood-opacity="0.313726"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1635" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1637" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.3"
+         result="blur"
+         id="l-feGaussianBlur1639" />
+      <feOffset
+         dx="-2.77556e-17"
+         dy="0.4"
+         result="offset"
+         id="l-feOffset1641" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1643" />
+    </filter>
+    <radialGradient
+      
+       xlink:href="#l-linearGradient1811"
+       id="l-radialGradient1813"
+       cx="-6.32094"
+       cy="8.2753725"
+       fx="-6.32094"
+       fy="8.2753725"
+       r="6.3497664"
+       gradientTransform="matrix(0,1.8235594,-1.9965229,0,24.48854,20.372914)"
+       gradientUnits="userSpaceOnUse" />
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1339"
+       x="-0.15867179"
+       y="-0.1586718"
+       width="1.3044274"
+       height="1.3044274">
+      <feFlood
+         flood-opacity="0.101961"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1329" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1331" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1333" />
+      <feOffset
+         dx="-0.1"
+         dy="-0.1"
+         result="offset"
+         id="l-feOffset1335" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1337" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1423"
+       x="-0.055579044"
+       y="-0.11605552"
+       width="1.1227371"
+       height="1.2562893">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1413" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1415" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1417" />
+      <feOffset
+         dx="0.1"
+         dy="0.1"
+         result="offset"
+         id="l-feOffset1419" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1421" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1435"
+       x="-0.055101475"
+       y="-0.11819957"
+       width="1.1216824"
+       height="1.2610241">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1425" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1427" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1429" />
+      <feOffset
+         dx="0.1"
+         dy="0.1"
+         result="offset"
+         id="l-feOffset1431" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1433" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+      
+       id="l-filter1665"
+       x="-0.037796634"
+       y="-0.041548441"
+       width="1.0755933"
+       height="1.1090647">
+      <feFlood
+         flood-opacity="0.2"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="l-feFlood1655" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="l-feComposite1657" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.2"
+         result="blur"
+         id="l-feGaussianBlur1659" />
+      <feOffset
+         dx="0"
+         dy="0.3"
+         result="offset"
+         id="l-feOffset1661" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="l-feComposite1663" />
+    </filter>
+  </defs>
+  
+  
+  <g
+     id="l-layer1"
+    
+    >
+    <path
+       id="l-path1437"
+       style="color:#1F1C16;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#1F1C16;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#1F1C16;solid-opacity:1;vector-effect:none;fill:#F7F2E8;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.05833;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#1F1C16;filter:url(#l-filter1665)"
+       d="M 8.4728689,8.8222004 C 8.1794842,8.8177704 7.9393222,9.0570033 7.9390512,9.353951 v 6.971667 c 2.7e-5,0.02214 0.0058,0.04186 0.0083,0.06305 -0.02608,0.123809 0.03505,0.253175 0.188619,0.3483 l 0.0098,0.0057 c 0.0313,0.02435 0.06396,0.04519 0.09973,0.06201 l 5.5671038,3.447851 c 0.262619,0.162578 0.688745,0.162578 0.951364,0 l 5.565555,-3.446818 c 0.03799,-0.01765 0.07298,-0.03953 0.105936,-0.06563 l 0.0052,-0.0031 c 0.152929,-0.09473 0.214368,-0.223407 0.189136,-0.346749 0.0026,-0.02169 0.0088,-0.0419 0.0088,-0.0646 V 9.353951 c -4.4e-5,-0.3031347 -0.249579,-0.5449819 -0.548824,-0.5317506 -0.08971,0.00373 -0.177199,0.030508 -0.253731,0.078031 L 14.288537,12.34705 8.7395189,8.9002319 c -0.08045,-0.0498 -0.172351,-0.076665 -0.26665,-0.078031 z" />
+    <g
+       id="l-g925"
+       style="stroke:#DFA654;stroke-width:1.2238;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;"
+       transform="matrix(0.85963426,0,0,0.8699776,1.7871228,12.058942)">
+      <path
+         id="l-path1331"
+         style="fill:#DFA654;fill-opacity:1;stroke:#DFA654;stroke-width:1.2238;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers;"
+         d="M 21.317017,-3.1088137 14.713015,0.94444148 21.317017,4.9034017 Z"
+         />
+      <path
+         id="l-rect844"
+         style="fill:#DFA654;fill-opacity:1;stroke:#DFA654;stroke-width:1.2238;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers;"
+         d="M 7.7686424,-3.1088137 14.372644,0.94444148 7.7686423,4.9034017 Z"
+         />
+      <g
+         style="opacity:1;fill:#D79029;fill-opacity:1;"
+         transform="matrix(0.85298692,0.52193229,-0.85298692,0.52193229,-0.61557187,0)"
+         id="l-g1010">
+        <path
+          
+           id="l-path1012"
+           d="M 2.0991143,-8.57763 10.735463,-4.4416784 9.8413019,-8.57763 Z"
+           style="color:#1F1C16;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#1F1C16;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#1F1C16;solid-opacity:1;vector-effect:none;fill:#D79029;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.29694;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#1F1C16;stop-opacity:1;filter:url(#l-filter1423)" />
+      </g>
+      <g
+         id="l-g1318"
+         transform="matrix(-0.85298692,0.52193229,0.85298692,0.52193229,29.699535,0)"
+         style="opacity:1;fill:#D79029;fill-opacity:1;filter:url(#l-filter1435)">
+        <path
+           style="color:#1F1C16;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#1F1C16;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#1F1C16;solid-opacity:1;vector-effect:none;fill:#D79029;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.29694;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#1F1C16;stop-opacity:1;"
+           d="M 2.0991143,-8.57763 10.810315,-4.5167015 9.8413019,-8.57763 Z"
+           id="l-path1316"
+           />
+      </g>
+      <path
+         id="l-rect833"
+         style="fill:#D79029;fill-opacity:1;stroke:#D79029;stroke-width:1.29694;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers;filter:url(#l-filter1339)"
+         transform="matrix(0.85298692,0.52193229,-0.85298692,0.52193229,0,0)"
+         d="M 9.4801311,-7.5676155 H 17.222339 V 0.17459202 H 9.4801311 Z" />
+      <g
+         id="l-g971"
+         transform="translate(0.00353217)">
+        <ellipse
+           style="fill:#4A4740;fill-opacity:1;stroke:none;stroke-width:1.52975;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill;"
+           id="l-path965"
+           cx="12.383472"
+           cy="5.4097691"
+           rx="0.68628144"
+           ry="0.6781221" />
+        <ellipse
+           style="fill:#4A4740;fill-opacity:1;stroke:none;stroke-width:1.52975;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill;"
+           id="l-ellipse967"
+           cx="16.692476"
+           cy="5.4097691"
+           rx="0.68628144"
+           ry="0.6781221" />
+      </g>
+      <g
+         id="l-g999"
+         transform="matrix(0.85298692,0.52193229,-0.85298692,0.52193229,0,0)"
+         style="opacity:1;" />
+      <ellipse
+         style="fill:#4A4740;fill-opacity:1;stroke:none;stroke-width:1.52975;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill;"
+         id="l-ellipse974"
+         cx="14.541507"
+         cy="8.7224464"
+         rx="0.84374368"
+         ry="0.83371228" />
+    </g>
+    <g
+       id="l-g1291"
+       transform="matrix(0.73325678,0.4540694,-0.73325678,0.4540694,-11.442045,12.058942)"
+       style="stroke:#DFA654;stroke-width:1.2238;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#l-filter1645)" />
+    <g
+       style="stroke:#DFA654;stroke-width:1.2238;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;"
+       transform="matrix(0.85963426,0,0,0.8699776,1.7871228,12.058942)"
+       id="l-g1529">
+      <g
+         id="l-g1527"
+         transform="matrix(0.85298692,0.52193229,-0.85298692,0.52193229,-15.389298,0)" />
+    </g>
+    <g
+       id="l-g1029"
+       transform="matrix(0.73325678,0.4540694,-0.73325678,0.4540694,-11.442045,12.058942)"
+       style="stroke:#DFA654;stroke-width:1.2238;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <g
+       id="l-g1035"
+       transform="matrix(0.73325678,0.4540694,-0.73325678,0.4540694,-24.671213,12.058942)"
+       style="stroke:#DFA654;stroke-width:1.2238;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <g
+       id="l-g1723"
+       transform="matrix(0.73325678,0.4540694,-0.73325678,0.4540694,-11.442045,12.058942)"
+       style="stroke:#DFA654;stroke-width:1.2238;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#l-filter1645)" />
+    <g
+       id="l-g1764"
+       transform="matrix(0.73325678,0.4540694,-0.73325678,0.4540694,-12.500377,12.058942)"
+       style="stroke:#DFA654;stroke-width:1.2238;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;" />
+    <path
+       id="l-path1777"
+       style="color:#1F1C16;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#1F1C16;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#1F1C16;solid-opacity:1;vector-effect:none;fill:url(#l-radialGradient1813);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.05833;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#1F1C16"
+       d="M 8.4728689,8.8222004 C 8.1794842,8.8177704 7.9393222,9.0570033 7.9390512,9.353951 v 6.971667 c 2.7e-5,0.02214 0.0058,0.04186 0.0083,0.06305 -0.02608,0.123809 0.03505,0.253175 0.188619,0.3483 l 0.0098,0.0057 c 0.0313,0.02435 0.06396,0.04519 0.09973,0.06201 l 5.5671038,3.447851 c 0.262619,0.162578 0.688745,0.162578 0.951364,0 l 5.565555,-3.446818 c 0.03799,-0.01765 0.07298,-0.03953 0.105936,-0.06563 l 0.0052,-0.0031 c 0.152929,-0.09473 0.214368,-0.223407 0.189136,-0.346749 0.0026,-0.02169 0.0088,-0.0419 0.0088,-0.0646 V 9.353951 c -4.4e-5,-0.3031347 -0.249579,-0.5449819 -0.548824,-0.5317506 -0.08971,0.00373 -0.177199,0.030508 -0.253731,0.078031 L 14.288537,12.34705 8.7395189,8.9002319 c -0.08045,-0.0498 -0.172351,-0.076665 -0.26665,-0.078031 z" />
+  </g>
+</svg></g>
+</svg>

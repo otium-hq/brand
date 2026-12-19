@@ -1,0 +1,70 @@
+# Winter — Nord (dark) / Polar (light)
+# Nord and Polar hues (nordtheme)
+
+[meta]
+name = "Nord"
+wallpapers = ["cerro-torre-4", "snowy-valley", "bogota-nevada"]  # one per day, see wallpapers.toml
+dark_name = "Nord"
+light_name = "Polar"
+
+[dark]  # Nord
+bg      = "#2e3440"  # nord0
+bg_alt  = "#3b4252"  # nord1
+bg_hl   = "#434c5e"  # nord2
+border  = "#4c566a"  # nord3
+fg      = "#d8dee9"  # nord4
+fg_dim  = "#616e88"  # nord3 blended toward nord0
+sel_bg  = "#4c566a"  # nord3
+sel_fg  = "#eceff4"  # nord6
+accent  = "#88c0d0"  # frostCyan
+accent2 = "#5e81ac"  # nord10
+urgent  = "#bf616a"  # auroraRed
+c0  = "#3b4252"
+c1  = "#bf616a"
+c2  = "#a3be8c"
+c3  = "#ebcb8b"
+c4  = "#81a1c1"
+c5  = "#b48ead"
+c6  = "#88c0d0"
+c7  = "#e5e9f0"
+c8  = "#4c566a"
+c9  = "#bf616a"
+c10 = "#a3be8c"
+c11 = "#ebcb8b"
+c12 = "#81a1c1"
+c13 = "#b48ead"
+c14 = "#8fbcbb"
+c15 = "#eceff4"
+c16 = "#88c0d0"
+c17 = "#5e81ac"
+
+[light]  # Polar — nord hues on snow
+bg      = "#d8dee9"
+bg_alt  = "#e5e9f0"
+bg_hl   = "#eceff4"
+border  = "#aeb3bb"
+fg      = "#2e3440"  # nord0
+fg_dim  = "#7b88a1"  # nord3 lightened for contrast on snow
+sel_bg  = "#b3c1d6"  # nord4 pulled toward blue
+sel_fg  = "#2e3440"  # nord0
+accent  = "#6c8e8e"  # polar's muted cyan
+accent2 = "#5e81ac"  # nord10
+urgent  = "#bf616a"  # auroraRed
+c0  = "#3b4252"
+c1  = "#bf616a"
+c2  = "#a3be8c"
+c3  = "#6b5722"
+c4  = "#5e81ac"
+c5  = "#b48ead"
+c6  = "#6c8e8e"
+c7  = "#e5e9f0"
+c8  = "#4c566a"
+c9  = "#bf616a"
+c10 = "#a3be8c"
+c11 = "#745e24"
+c12 = "#81a1c1"
+c13 = "#b48ead"
+c14 = "#8fbcbb"
+c15 = "#eceff4"
+c16 = "#88c0d0"
+c17 = "#5e81ac"

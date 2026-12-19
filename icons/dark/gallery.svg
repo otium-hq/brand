@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -10 120 124" width="120" height="124">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#906C38"/><stop offset="1" stop-color="#6C4815"/></linearGradient>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="6" x2="0" y2="58"><stop offset="0" stop-color="#E4BA6A"/><stop offset="1" stop-color="#B4843A"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <!-- Reason: neumorphic pair, light from top-left and shade to bottom-right, lifts the clay off the page -->
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="-4" dy="-4" stdDeviation="4" flood-color="#fff" flood-opacity=".07"/>
+      <feDropShadow dx="5" dy="8" stdDeviation="6" flood-color="#000" flood-opacity=".7"/>
+    </filter>
+    <filter id="emboss" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="1.6" stdDeviation="1" flood-color="#000" flood-opacity=".6"/>
+    </filter>
+  </defs>
+  <g filter="url(#lift)"><rect x="8" y="6" width="80" height="80" rx="26" fill="url(#tile)"/></g>
+  <rect x="9" y="7" width="78" height="78" rx="25" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  <g filter="url(#emboss)" transform="translate(21 19) scale(.84)"><svg x="-4" y="-4" width="72" height="72" viewBox="142.155 142.15 227.7 227.7" xmlns:xlink="http://www.w3.org/1999/xlink"><defs></defs><path d="M152.29 298.99l42.33-56.35q1.59-2.12 3.84-3.17 2.25-1.06 4.63-1.06t4.63 1.06q2.25 1.06 3.84 3.17l35.98 47.89q1.59 2.12 3.7 3.17 2.12 1.06 4.76 1.06 6.61 0 9.52-5.95 2.91-5.95-1.06-11.24l-26.99-35.72 31.22-41.54q1.59-2.12 3.84-3.17 2.25-1.06 4.63-1.06t4.63 1.06q2.25 1.06 3.84 3.17l74.08 98.68q3.97 5.29 1.06 11.11-2.91 5.82-9.52 5.82H160.76q-6.61 0-9.52-5.82-2.91-5.82 1.06-11.11z" fill="#F7F2E8" stroke-width="0.264568"/></svg></g>
+</svg>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OTIUM · brand sheet</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,500;1,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+.light{--umber:#7A5233;--aegean:#2F6690;--verdigris:#2B7A71;--tyrian:#6E3B6E;--laurel:#56713A;--paper:#FAF7F0;--raised:#F1EDE2;--surface:#FFFFFF;--ink:#1F1C16;--dim:rgba(31,28,22,.64);--faint:rgba(31,28,22,.40);--hairline:rgba(31,28,22,.10);--gold:#9A671D;--bronze:#C08A3E;--gold-soft:rgba(154,103,29,.10);--gold-border:rgba(154,103,29,.35);--terracotta:#B4543C}
+.dark{--umber:#B88D66;--aegean:#74A8D1;--verdigris:#62B7AC;--tyrian:#B585B5;--laurel:#9AB76E;--paper:#14120E;--raised:#1C1914;--surface:#24201A;--ink:#F3EDE1;--dim:rgba(243,237,225,.64);--faint:rgba(243,237,225,.40);--hairline:rgba(243,237,225,.10);--gold:#D4A253;--bronze:#C08A3E;--gold-soft:rgba(212,162,83,.10);--gold-border:rgba(212,162,83,.35);--terracotta:#D2694D}
+*{box-sizing:border-box;margin:0}
+body{display:flex;flex-wrap:wrap;min-height:100vh}
+section{flex:1 1 640px;padding:56px;background:var(--paper);color:var(--ink);font-family:'Exo 2',sans-serif}
+.mode,h3{font-family:'Fira Code',monospace;font-weight:400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.mode{color:var(--faint)}
+h3{color:var(--gold);margin-bottom:14px}
+.mark{display:flex;align-items:center;gap:18px;margin:28px 0 6px}
+.mark img{width:100px}
+.word{font-family:Fraunces,serif;font-size:84px;letter-spacing:.14em}
+.tag{font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:24px;color:var(--dim)}
+.meander{display:block;width:100%;height:18px;margin:30px 0}
+.swatches{display:flex;gap:10px;margin-bottom:30px}
+.swatches div{flex:1;height:84px;border-radius:12px;border:1px solid var(--hairline);display:flex;align-items:flex-end;padding:8px;font:11px 'Fira Code',monospace}
+.type{display:flex;flex-direction:column;gap:6px;margin-bottom:30px}
+.type .display{font-family:Fraunces,serif;font-weight:300;font-size:44px}
+.type .body{font-size:20px}
+.type .mono{font-family:'Fira Code',monospace;font-size:15px;color:var(--dim)}
+.agents{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:30px}
+.agents div{text-align:center}
+.agents img{width:120px;display:block;margin:0 auto}
+.agents b{display:block;font-family:Fraunces,serif;font-weight:500;font-size:20px;margin-top:8px}
+.agents i{font-family:Fraunces,serif;font-size:14px;color:var(--faint)}
+.card{background:var(--surface);border:1px solid var(--hairline);border-radius:18px;padding:22px;display:flex;gap:18px;align-items:center}
+.card .icon{width:76px;flex:none;margin:-6px 0}
+.card .icon img{width:76px;display:block}
+.card b{font-family:Fraunces,serif;font-weight:500;font-size:24px}
+.card p{color:var(--dim);font-size:16px;margin-top:4px}
+.pill{margin-left:auto;font:12px 'Fira Code',monospace;color:var(--terracotta);border:1px solid var(--terracotta);border-radius:99px;padding:4px 10px}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px 0;margin-bottom:30px;text-align:center}
+.apps img{width:96px;display:block;margin:0 auto -4px}
+.apps span{font-size:13px;color:var(--dim)}
+</style>
+</head>
+<body>
+<!-- Reason: one panel per mode; icon paths and the meander id are the only differences -->
+<section class="light">
+  <div class="mode">light · dies</div>
+  <div class="mark"><img src="logo/light/otium.svg" alt=""><span class="word">OTIUM</span></div>
+  <div class="tag">Live leisurely.</div>
+  <svg class="meander"><pattern id="key-light" width="36" height="18" patternUnits="userSpaceOnUse"><path d="M0 17H34V1H10V11H26V7H18" fill="none" stroke="rgba(154,103,29,.35)" stroke-width="2"/></pattern><rect width="100%" height="18" fill="url(#key-light)"/></svg>
+  <h3>Palette</h3>
+  <div class="swatches">
+    <div style="background:var(--paper)">paper #FAF7F0</div>
+    <div style="background:var(--raised)">raised #F1EDE2</div>
+    <div style="background:var(--ink);color:var(--paper)">ink #1F1C16</div>
+    <div style="background:var(--gold);color:var(--paper)">gold #9A671D</div>
+    <div style="background:var(--bronze)">bronze #C08A3E</div>
+    <div style="background:var(--terracotta);color:var(--paper)">terracotta #B4543C</div>
+  </div>
+  <h3>Accents</h3>
+  <div class="swatches">
+    <div style="background:var(--umber);color:var(--paper)">umber #7A5233</div>
+    <div style="background:var(--aegean);color:var(--paper)">aegean #2F6690</div>
+    <div style="background:var(--verdigris);color:var(--paper)">verdigris #2B7A71</div>
+    <div style="background:var(--tyrian);color:var(--paper)">tyrian #6E3B6E</div>
+    <div style="background:var(--laurel);color:var(--paper)">laurel #56713A</div>
+  </div>
+  <h3>Type</h3>
+  <div class="type"><span class="display">Otium cum dignitate</span><span class="body">Exo 2 · interface and body text</span><span class="mono">Fira Code · 21:04 · 62 bpm</span></div>
+  <h3>Avatars</h3>
+  <div class="agents">
+    <div><img src="avatars/light/mind.svg" alt=""><b>Minerva</b><i>mind</i></div>
+    <div><img src="avatars/light/body.svg" alt=""><b>Atlas</b><i>body</i></div>
+    <div><img src="avatars/light/engineer.svg" alt=""><b>Vulcan</b><i>engineer</i></div>
+    <div><img src="avatars/light/assistant.svg" alt=""><b>Mercury</b><i>assistant</i></div>
+    <div><img src="avatars/light/frontdesk.svg" alt=""><b>Janus</b><i>front desk</i></div>
+  </div>
+  <h3>Apps</h3>
+  <div class="apps">
+    <div><img src="icons/light/home-assistant.svg" alt=""><span>Home Assistant</span></div>
+    <div><img src="icons/light/fennec.svg" alt=""><span>Fennec</span></div>
+    <div><img src="icons/light/catima.svg" alt=""><span>Catima</span></div>
+    <div><img src="icons/light/newpipe.svg" alt=""><span>NewPipe</span></div>
+    <div><img src="icons/light/wger.svg" alt=""><span>Wger</span></div>
+    <div><img src="icons/light/lissen.svg" alt=""><span>Lissen</span></div>
+    <div><img src="icons/light/jellyfin.svg" alt=""><span>Jellyfin</span></div>
+    <div><img src="icons/light/paperless.svg" alt=""><span>Paperless</span></div>
+    <div><img src="icons/light/k9-mail.svg" alt=""><span>K-9 Mail</span></div>
+    <div><img src="icons/light/contacts.svg" alt=""><span>Contacts</span></div>
+    <div><img src="icons/light/gallery.svg" alt=""><span>Gallery</span></div>
+    <div><img src="icons/light/calendar.svg" alt=""><span>Calendar</span></div>
+    <div><img src="icons/light/phone.svg" alt=""><span>Phone</span></div>
+    <div><img src="icons/light/element.svg" alt=""><span>Element</span></div>
+    <div><img src="icons/light/comaps.svg" alt=""><span>CoMaps</span></div>
+    <div><img src="icons/light/tempus.svg" alt=""><span>Tempus</span></div>
+  </div>
+  <h3>Component</h3>
+  <div class="card"><div class="icon"><img src="avatars/light/mind.svg" alt=""></div><div><b>Minerva</b><p>Evening reflection at 21:00 · 4-day streak</p></div><span class="pill">due</span></div>
+</section>
+<section class="dark">
+  <div class="mode">dark · nox</div>
+  <div class="mark"><img src="logo/dark/otium.svg" alt=""><span class="word">OTIUM</span></div>
+  <div class="tag">Live leisurely.</div>
+  <svg class="meander"><pattern id="key-dark" width="36" height="18" patternUnits="userSpaceOnUse"><path d="M0 17H34V1H10V11H26V7H18" fill="none" stroke="rgba(212,162,83,.35)" stroke-width="2"/></pattern><rect width="100%" height="18" fill="url(#key-dark)"/></svg>
+  <h3>Palette</h3>
+  <div class="swatches">
+    <div style="background:var(--paper)">paper #14120E</div>
+    <div style="background:var(--raised)">raised #1C1914</div>
+    <div style="background:var(--ink);color:var(--paper)">ink #F3EDE1</div>
+    <div style="background:var(--gold);color:var(--paper)">gold #D4A253</div>
+    <div style="background:var(--bronze)">bronze #C08A3E</div>
+    <div style="background:var(--terracotta);color:var(--paper)">terracotta #D2694D</div>
+  </div>
+  <h3>Accents</h3>
+  <div class="swatches">
+    <div style="background:var(--umber);color:var(--paper)">umber #B88D66</div>
+    <div style="background:var(--aegean);color:var(--paper)">aegean #74A8D1</div>
+    <div style="background:var(--verdigris);color:var(--paper)">verdigris #62B7AC</div>
+    <div style="background:var(--tyrian);color:var(--paper)">tyrian #B585B5</div>
+    <div style="background:var(--laurel);color:var(--paper)">laurel #9AB76E</div>
+  </div>
+  <h3>Type</h3>
+  <div class="type"><span class="display">Otium cum dignitate</span><span class="body">Exo 2 · interface and body text</span><span class="mono">Fira Code · 21:04 · 62 bpm</span></div>
+  <h3>Avatars</h3>
+  <div class="agents">
+    <div><img src="avatars/dark/mind.svg" alt=""><b>Minerva</b><i>mind</i></div>
+    <div><img src="avatars/dark/body.svg" alt=""><b>Atlas</b><i>body</i></div>
+    <div><img src="avatars/dark/engineer.svg" alt=""><b>Vulcan</b><i>engineer</i></div>
+    <div><img src="avatars/dark/assistant.svg" alt=""><b>Mercury</b><i>assistant</i></div>
+    <div><img src="avatars/dark/frontdesk.svg" alt=""><b>Janus</b><i>front desk</i></div>
+  </div>
+  <h3>Apps</h3>
+  <div class="apps">
+    <div><img src="icons/dark/home-assistant.svg" alt=""><span>Home Assistant</span></div>
+    <div><img src="icons/dark/fennec.svg" alt=""><span>Fennec</span></div>
+    <div><img src="icons/dark/catima.svg" alt=""><span>Catima</span></div>
+    <div><img src="icons/dark/newpipe.svg" alt=""><span>NewPipe</span></div>
+    <div><img src="icons/dark/wger.svg" alt=""><span>Wger</span></div>
+    <div><img src="icons/dark/lissen.svg" alt=""><span>Lissen</span></div>
+    <div><img src="icons/dark/jellyfin.svg" alt=""><span>Jellyfin</span></div>
+    <div><img src="icons/dark/paperless.svg" alt=""><span>Paperless</span></div>
+    <div><img src="icons/dark/k9-mail.svg" alt=""><span>K-9 Mail</span></div>
+    <div><img src="icons/dark/contacts.svg" alt=""><span>Contacts</span></div>
+    <div><img src="icons/dark/gallery.svg" alt=""><span>Gallery</span></div>
+    <div><img src="icons/dark/calendar.svg" alt=""><span>Calendar</span></div>
+    <div><img src="icons/dark/phone.svg" alt=""><span>Phone</span></div>
+    <div><img src="icons/dark/element.svg" alt=""><span>Element</span></div>
+    <div><img src="icons/dark/comaps.svg" alt=""><span>CoMaps</span></div>
+    <div><img src="icons/dark/tempus.svg" alt=""><span>Tempus</span></div>
+  </div>
+  <h3>Component</h3>
+  <div class="card"><div class="icon"><img src="avatars/dark/mind.svg" alt=""></div><div><b>Minerva</b><p>Evening reflection at 21:00 · 4-day streak</p></div><span class="pill">due</span></div>
+</section>
+</body>
+</html>
