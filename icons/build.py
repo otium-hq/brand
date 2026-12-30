@@ -231,7 +231,8 @@ def main() -> None:
         "tempus": (P["terracotta"], strip(vector_to_svg((X / "tempus-fg.xml").read_text(), {}, crop=True), [0]), True),
     }
     for a, (repo, c) in {"phone": ("Phone", P["laurel"]), "contacts": ("Contacts", P["terracotta"]),
-                         "calendar": ("Calendar", P["tyrian"]), "gallery": ("Gallery", P["gold"])}.items():
+                         "calendar": ("Calendar", P["tyrian"]), "gallery": ("Gallery", P["gold"]),
+                         "messages": ("Messages", P["aegean"])}.items():
         spec[a] = (c, mono(vector_to_svg((X / f"fossify-{repo}-fg.xml").read_text(), {}, crop=True), paper), False)
     for mode in ("light", "dark"):
         out = ASSETS / "icons" / mode
