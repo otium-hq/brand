@@ -204,7 +204,8 @@ def main() -> None:
     src = {a: (HERE / f).read_text() for a, f in {
         "jellyfin": "jellyfin.svg", "newpipe": "newpipe.svg",
         "home-assistant": "home-assistant.svg", "element": "element.svg", "paperless": "paperless-ngx.svg",
-        "wger": "wger.svg", "fennec": "fennec.svg", "lissen": "lissen.svg"}.items()}
+        "wger": "wger.svg", "fennec": "fennec.svg", "lissen": "lissen.svg",
+        "kromite": "kromite.svg"}.items()}
     k9c = {"app_logo_main": "#ff1744", "app_logo_highlight_light": "#ff4569", "app_logo_highlight_dark": "#d81a3d"}
     cmc = {"fg_app_icon_white": "#fefdf6", "fg_app_icon_release": "#ccdfca"}
     cat_fg = re.search(r"<svg[^>]*>(.*)</svg>", (X / "catima-fg.svg").read_text(), re.S).group(1)
@@ -215,6 +216,8 @@ def main() -> None:
         "home-assistant": (P["aegean"], mono(strip(src["home-assistant"], [0]), paper), False),
         "catima": (P["aegean"], f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">{cat_fg}</svg>', True),
         "newpipe": (P["terracotta"], mono(src["newpipe"], paper), False),
+        # Reason: not mono(), which would paint over the mask that cuts the ring out; the source is already in paper
+        "kromite": (P["bronze"], src["kromite"], False),
         "wger": (P["aegean"], mono(strip(src["wger"], [0]), paper), False),
         "jellyfin": (shade(P["tyrian"], -.55), src["jellyfin"], True),
         "paperless": (P["laurel"], mono(src["paperless"], paper), False),
