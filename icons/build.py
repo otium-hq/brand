@@ -170,7 +170,7 @@ def mono(svg: str, color: str) -> str:
 
 
 OPTICAL = {"phone": 1.07}
-ON_CLAY = ("fennec", "lissen")
+ON_CLAY = ("lissen",)
 
 
 def normalize(marks: dict[str, str], fill: float = .70) -> dict[str, str]:
@@ -204,7 +204,7 @@ def main() -> None:
     src = {a: (HERE / f).read_text() for a, f in {
         "jellyfin": "jellyfin.svg", "newpipe": "newpipe.svg",
         "home-assistant": "home-assistant.svg", "element": "element.svg", "paperless": "paperless-ngx.svg",
-        "wger": "wger.svg", "fennec": "fennec.svg", "lissen": "lissen.svg",
+        "wger": "wger.svg", "lissen": "lissen.svg",
         "kromite": "kromite.svg"}.items()}
     k9c = {"app_logo_main": "#ff1744", "app_logo_highlight_light": "#ff4569", "app_logo_highlight_dark": "#d81a3d"}
     cmc = {"fg_app_icon_white": "#fefdf6", "fg_app_icon_release": "#ccdfca"}
@@ -233,7 +233,7 @@ def main() -> None:
         out = ASSETS / "icons" / mode
         for old in out.glob("*.svg"):
             old.unlink()
-        # Reason: Fennec and Lissen keep their own colours on the plain clay tile, by owner request
+        # Reason: Lissen keeps its own colours on the plain clay tile, by owner request
         marks = {a: (recolor_svg(svg, mode) if keep else svg) for a, (tile, svg, keep) in spec.items()}
         for a in ON_CLAY:
             marks[a] = recolor_svg(src[a], mode)
