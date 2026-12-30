@@ -205,7 +205,7 @@ def main() -> None:
         "jellyfin": "jellyfin.svg", "newpipe": "newpipe.svg",
         "home-assistant": "home-assistant.svg", "element": "element.svg", "paperless": "paperless-ngx.svg",
         "wger": "wger.svg", "lissen": "lissen.svg",
-        "kromite": "kromite.svg"}.items()}
+        "kromite": "kromite.svg", "food": "food.svg", "music": "music.svg", "insurer": "insurer.svg"}.items()}
     k9c = {"app_logo_main": "#ff1744", "app_logo_highlight_light": "#ff4569", "app_logo_highlight_dark": "#d81a3d"}
     cmc = {"fg_app_icon_white": "#fefdf6", "fg_app_icon_release": "#ccdfca"}
     cat_fg = re.search(r"<svg[^>]*>(.*)</svg>", (X / "catima-fg.svg").read_text(), re.S).group(1)
@@ -218,6 +218,10 @@ def main() -> None:
         "newpipe": (P["terracotta"], mono(src["newpipe"], paper), False),
         # Reason: not mono(), which would paint over the mask that cuts the ring out; the source is already in paper
         "kromite": (P["bronze"], src["kromite"], False),
+        # What Mercury does outside our apps; drawn in paper already
+        "food": (P["terracotta"], src["food"], False),
+        "music": (P["gold"], src["music"], False),
+        "insurer": (P["umber"], src["insurer"], False),
         "wger": (P["aegean"], mono(strip(src["wger"], [0]), paper), False),
         "jellyfin": (shade(P["tyrian"], -.55), src["jellyfin"], True),
         "paperless": (P["laurel"], mono(src["paperless"], paper), False),
