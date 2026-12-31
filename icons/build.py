@@ -204,7 +204,7 @@ def main() -> None:
     src = {a: (HERE / f).read_text() for a, f in {
         "jellyfin": "jellyfin.svg", "newpipe": "newpipe.svg",
         "home-assistant": "home-assistant.svg", "element": "element.svg", "paperless": "paperless-ngx.svg",
-        "wger": "wger.svg", "lissen": "lissen.svg",
+        "wger": "wger.svg", "lissen": "lissen.svg", "immich": "immich.svg",
         "kromite": "kromite.svg", "food": "food.svg", "music": "music.svg", "insurer": "insurer.svg"}.items()}
     k9c = {"app_logo_main": "#ff1744", "app_logo_highlight_light": "#ff4569", "app_logo_highlight_dark": "#d81a3d"}
     cmc = {"fg_app_icon_white": "#fefdf6", "fg_app_icon_release": "#ccdfca"}
@@ -225,6 +225,8 @@ def main() -> None:
         "wger": (P["aegean"], mono(strip(src["wger"], [0]), paper), False),
         "jellyfin": (shade(P["tyrian"], -.55), src["jellyfin"], True),
         "paperless": (P["laurel"], mono(src["paperless"], paper), False),
+        # Reason: its file colours the petals with style attributes, which mono() doesn't see
+        "immich": (P["terracotta"], mono(src["immich"].replace('style="fill:', 'fill="'), paper), False),
         "k9-mail": (shade(P["terracotta"], .72), vector_to_svg((X / "k9-logo.xml").read_text(), k9c, crop=False), True),
         "element": (P["verdigris"], mono(strip(src["element"], [0]), paper), False),
         "comaps": (P["laurel"], vector_to_svg((X / "comaps-fg.xml").read_text(), cmc, crop=True), True),
